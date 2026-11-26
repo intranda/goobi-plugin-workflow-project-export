@@ -4,12 +4,12 @@
   <parent>
     <groupId>io.goobi.workflow</groupId>
     <artifactId>workflow-base</artifactId>
-    <version>24.12.1</version>
+    <version>dev-SNAPSHOT</version>
     <relativePath/>
   </parent>
   <groupId>io.goobi.workflow.plugin</groupId>
   <artifactId>plugin-workflow-project-export</artifactId>
-  <version>24.12.1</version>
+  <version>${revision}</version>
   <properties>
     <revision>dev-SNAPSHOT</revision>
   </properties>
@@ -28,7 +28,7 @@
     <dependency>
       <groupId>io.goobi.workflow</groupId>
       <artifactId>workflow-core</artifactId>
-      <version>24.12.1</version>
+      <version>${revision}</version>
       <classifier>classes</classifier>
     </dependency>
   </dependencies>
